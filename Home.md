@@ -11,3 +11,8 @@ In this example if I wanted to put it into the galam area I would install it the
 ![image](https://github.com/user-attachments/assets/4b89ef01-f843-469f-9436-13ba97973b23)
 
 And then everything would pop to where it would need to be with no problems.
+
+# Uninstallation
+
+This is where things become more involved, because you have to manually delete the files that were extracted.
+Unfortunately, there's not currently a automatic method that I have the ability to setup.
