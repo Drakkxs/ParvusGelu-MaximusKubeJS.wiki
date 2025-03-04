@@ -15,4 +15,4 @@ And then everything would pop to where it would need to be with no problems.
 # Uninstallation
 
 This is where things become more involved, because you have to manually delete the files that were extracted.
-Unfortunately, there's not currently a automatic method that I have the ability to setup.
+Unfortunately, there is not a automatic method.
