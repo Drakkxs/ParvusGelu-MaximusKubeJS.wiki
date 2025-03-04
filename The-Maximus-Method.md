@@ -1,1 +1,0 @@
-A creature of pure desperation.
