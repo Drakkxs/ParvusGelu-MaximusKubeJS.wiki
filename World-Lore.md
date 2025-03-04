@@ -1,1 +1,1 @@
-What's about the world that this script exits in?
+The lore of a great world
