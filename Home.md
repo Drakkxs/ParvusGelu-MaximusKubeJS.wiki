@@ -1,6 +1,6 @@
 Welcome to the ParvusGelu-MaximusKubeJS wiki!
 
-# Installtion
+# Installation
 
 Installing the script pack is rather simple, just head to your Minecraft instance folder and extract it where the KubeJS folder and where the scripts folder of CraftTweaker would be installed.
 
